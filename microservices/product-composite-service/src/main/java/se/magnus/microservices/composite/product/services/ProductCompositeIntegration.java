@@ -2,10 +2,8 @@ package se.magnus.microservices.composite.product.services;
 
 import static org.springframework.http.HttpMethod.GET;
 
-import tools.jackson.core.JacksonException;
 import tools.jackson.databind.ObjectMapper;
-
-import java.io.IOException;
+import tools.jackson.core.JacksonException;
 import java.util.ArrayList;
 import java.util.List;
 import org.slf4j.Logger;
