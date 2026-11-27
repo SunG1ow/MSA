@@ -1,5 +1,6 @@
 server.port: 7004
 spring.web.error.include-message: always
+spring.jackson.mapper.allow-final-fields-as-mutators: true
 
 logging:
   level:
